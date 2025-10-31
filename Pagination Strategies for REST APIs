@@ -1,0 +1,16 @@
+# Pagination Strategies for REST APIs
+
+REST APIs often return large datasets that require pagination. This document outlines three common strategies:
+
+- **Offset-based**: Uses `limit` and `offset` parameters.
+- **Cursor-based**: Uses a token or ID to fetch the next page.
+- **Header-based**: Relies on HTTP headers like `Link`.
+
+Best practices:
+- Validate pagination parameters.
+- Implement retry logic for rate-limited endpoints.
+- Log pagination state for diagnostics.
+
+Tags: rest_api, pagination, connector
+Source: github_connector
+Language: en
